@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(if not exist \".vscode\" mkdir \".vscode\")",
+      "Bash(cmd /c \"if not exist .vscode mkdir .vscode\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

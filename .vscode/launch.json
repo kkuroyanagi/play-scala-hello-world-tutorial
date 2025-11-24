@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "scala",
+      "request": "attach",
+      "name": "Attach to Play App (Scala)",
+      "hostName": "localhost",
+      "port": 5005,
+      "buildTarget": "root"
+    },
+    {
+      "type": "java",
+      "request": "attach",
+      "name": "Attach to Play App (Java)",
+      "hostName": "localhost",
+      "port": 5005
+    }
+  ]
+}
